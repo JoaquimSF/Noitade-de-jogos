@@ -34,15 +34,16 @@ Para ver e gerenciar os alertas criados: [google.com/travel/flights/saves](https
 | DUB → GRU | 09/03 → 30/03 | [Abrir no Skyscanner](https://www.skyscanner.ie/transport/flights/dub/gru/270309/270330/?adultsv2=2&childrenv2=0&cabinclass=economy&currency=EUR) |
 | ORK → GRU | 09/03 → 30/03 | [Abrir no Skyscanner](https://www.skyscanner.ie/transport/flights/ork/gru/270309/270330/?adultsv2=2&childrenv2=0&cabinclass=economy&currency=EUR) |
 
-## 3. Kayak (datas ±3 dias)
+## 3. Kayak (opcional)
 1. Abra um link da tabela abaixo. O "1L" no link já indica bebê de colo.
-2. Clique em **"Rastrear preços"** (Track prices) e entre com o e-mail do Gmail.
+2. Espere a lista de voos carregar. No computador, ligue a chave **"Track prices" / "Acompanhar preços"**, no topo da coluna da esquerda, acima dos filtros. No celular, toque no sino 🔔 no topo. Depois entre com o e-mail do Gmail.
+   - Se a chave não aparecer: entre na conta (menu do canto superior direito → "Sign in") e recarregue a página. Ela só aparece em busca com datas exatas.
 
 | Rota | Datas | Link |
 |---|---|---|
-| SNN → GRU | 09/03 → 30/03 | [Abrir no Kayak](https://www.kayak.ie/flights/SNN-GRU/2027-03-09-flexible-3days/2027-03-30-flexible-3days/2adults/children-1L?sort=price_a) |
-| DUB → GRU | 09/03 → 30/03 | [Abrir no Kayak](https://www.kayak.ie/flights/DUB-GRU/2027-03-09-flexible-3days/2027-03-30-flexible-3days/2adults/children-1L?sort=price_a) |
-| ORK → GRU | 09/03 → 30/03 | [Abrir no Kayak](https://www.kayak.ie/flights/ORK-GRU/2027-03-09-flexible-3days/2027-03-30-flexible-3days/2adults/children-1L?sort=price_a) |
+| SNN → GRU | 09/03 → 30/03 | [Abrir no Kayak](https://www.kayak.ie/flights/SNN-GRU/2027-03-09/2027-03-30/2adults/children-1L?sort=price_a) |
+| DUB → GRU | 09/03 → 30/03 | [Abrir no Kayak](https://www.kayak.ie/flights/DUB-GRU/2027-03-09/2027-03-30/2adults/children-1L?sort=price_a) |
+| ORK → GRU | 09/03 → 30/03 | [Abrir no Kayak](https://www.kayak.ie/flights/ORK-GRU/2027-03-09/2027-03-30/2adults/children-1L?sort=price_a) |
 
 ## 4. Newsletters das companhias (avisam primeiro das promoções)
 - TAP: [flytap.com](https://www.flytap.com/en-ie/newsletter)
